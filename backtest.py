@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Backtester for btc-race-4h-20261129-1500, mirroring sim/bars/engine.ts fill math.
+"""Backtester for btc-race-24h-20261130-0200, mirroring sim/bars/engine.ts fill math.
 
 Prices raw int (price_scale 5), qty raw int (qty_scale 8), USDC raw (quote_scale 6).
 buy:  spend = N*(10000-4)/10000; price = open*(10000+2)/10000 * (1+spend/D);
@@ -10,7 +10,7 @@ Final flatten at last close vs c_depth. Equity marked at latest close (no costs)
 """
 import gzip, json, math, statistics
 
-KIT = "/home/hatch/workspace/makefun/btc-race-4h-20261129-1500-kit/btc-race-4h-20261129-1500-kit"
+KIT = "/home/hatch/workspace/makefun/btc-race-24h-20261130-0200-kit/btc-race-24h-20261130-0200-kit/btc-race-24h-20261130-0200-kit"
 FEE_BPS = 4
 SLIP_BPS = 2
 MAX_SLIP_BPS = 150
